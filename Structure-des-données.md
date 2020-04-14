@@ -4,7 +4,7 @@
      "$user_id": {
        "links": {
          "$link_id": {
-            "user_id": "$user_id"
+            "user_id": "$user_id",
             "url": "String",
             "shortUrl": "$link_id",
             "data": {
@@ -22,9 +22,9 @@
            "fields": [
              {
                "label": "String",
-               "type": "String", // [email, text...]
+               "type": "String",
              }
-           ]
+           ],
            "button_text": "String",
          }
        }
