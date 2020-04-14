@@ -12,7 +12,7 @@
               "views": "Number",
               "conversions": "Number",
             },
-            "popins": {
+            "popin": {
               "user_id": "$user_id",
               "name": "String",
               "content": "String",
