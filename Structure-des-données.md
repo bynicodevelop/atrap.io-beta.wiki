@@ -12,6 +12,7 @@
               "conversions": "Number"
             },
             "popin": {
+              "popin_id": "$popin_id",
               "name": "String",
               "content": "String",
               "fields": [
