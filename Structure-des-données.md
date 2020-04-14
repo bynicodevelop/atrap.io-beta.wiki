@@ -13,7 +13,6 @@
               "conversions": "Number",
             },
             "popin": {
-              "user_id": "$user_id",
               "name": "String",
               "content": "String",
               "fields": [
@@ -28,7 +27,6 @@
        },
        "popins": {
          "$popin_id": {
-           "user_id": "$user_id",
            "name": "String",
            "content": "String",
            "fields": [
