@@ -10,7 +10,7 @@
             "data": {
               "clicks": "Number",
               "views": "Number",
-              "conversions": "Number",
+              "conversions": "Number"
             },
             "popin": {
               "name": "String",
@@ -21,7 +21,7 @@
                   "type": "String",
                 }
               ],
-              "button_text": "String",
+              "button_text": "String"
             }
          }
        },
@@ -44,8 +44,8 @@
                "data": {
                  "clicks": "Number",
                  "views": "Number",
-                 "conversions": "Number",
-               },
+                 "conversions": "Number"
+               }
              }
            }
          }
