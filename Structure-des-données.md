@@ -11,6 +11,18 @@
               "clicks": "Number",
               "views": "Number",
               "conversions": "Number",
+            },
+            "popins": {
+              "user_id": "$user_id",
+              "name": "String",
+              "content": "String",
+              "fields": [
+                {
+                  "label": "String",
+                  "type": "String",
+                }
+              ],
+              "button_text": "String",
             }
          }
        },
