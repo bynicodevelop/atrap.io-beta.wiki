@@ -4,7 +4,6 @@
      "$user_id": {
        "links": {
          "$link_id": {
-            "user_id": "$user_id",
             "url": "String",
             "shortUrl": "$link_id",
             "data": {
@@ -38,7 +37,6 @@
            "button_text": "String",
            "links": {
              "$link_id": {
-               "user_id": "$user_id",
                "url": "String",
                "shortUrl": "$link_id",
                "data": {
