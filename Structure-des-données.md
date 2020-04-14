@@ -36,6 +36,18 @@
              }
            ],
            "button_text": "String",
+           "links": {
+             "$link_id": {
+               "user_id": "$user_id",
+               "url": "String",
+               "shortUrl": "$link_id",
+               "data": {
+                 "clicks": "Number",
+                 "views": "Number",
+                 "conversions": "Number",
+               },
+             }
+           }
          }
        }
      }
