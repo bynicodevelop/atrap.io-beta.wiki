@@ -4,6 +4,7 @@
      "$user_id": {
        "links": {
          "$link_id": {
+            "status": "String",
             "url": "String",
             "shortUrl": "$link_id",
             "data": {
@@ -27,6 +28,7 @@
        },
        "popins": {
          "$popin_id": {
+           "status": "String",
            "name": "String",
            "content": "String",
            "fields": [
@@ -37,6 +39,7 @@
            ],
            "button_text": "String",
            "links": {
+             "status": "String",
              "$link_id": {
                "url": "String",
                "shortUrl": "$link_id",
@@ -53,6 +56,7 @@
   },
   "links": {
     "$link_id": {
+      "status": "String",
       "url": "String",
       "shortUrl": "$link_id",
       "data": {
