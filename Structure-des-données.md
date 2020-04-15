@@ -39,14 +39,16 @@
            ],
            "button_text": "String",
            "links": {
-             "status": "String",
              "$link_id": {
-               "url": "String",
-               "shortUrl": "$link_id",
-               "data": {
-                 "clicks": "Number",
-                 "views": "Number",
-                 "conversions": "Number"
+               "status": "String",
+               "$link_id": {
+                 "url": "String",
+                 "shortUrl": "$link_id",
+                 "data": {
+                   "clicks": "Number",
+                   "views": "Number",
+                   "conversions": "Number"
+                 }
                }
              }
            }
